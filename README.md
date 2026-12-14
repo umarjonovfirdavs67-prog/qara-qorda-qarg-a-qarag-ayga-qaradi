@@ -1,0 +1,1 @@
+# qara-qorda-qarg-a-qarag-ayga-qaradi
